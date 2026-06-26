@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanmay Atul Dhoot | Interactive Web Resume</title>
+  <meta name="description" content="Professional portfolio and interactive resume of Tanmay Atul Dhoot - AI/ML & Backend Software Engineer.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Background Decorative Blurs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- Outer Glass Wrapper -->
+  <div class="app-container">
+    
+    <!-- Top Action Bar -->
+    <header class="action-bar">
+      <div class="theme-switch-container">
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+      <div class="print-container">
+        <button id="print-button" class="btn btn-primary">
+          <i class="fa-solid fa-file-pdf"></i>
+          <span>Save as PDF</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Grid Layout -->
+    <main class="resume-grid">
+      
+      <!-- Left Sidebar: Profile Details -->
+      <aside class="profile-card">
+        <div class="profile-header">
+          <div class="profile-avatar">
+            <span class="avatar-text">TD</span>
+          </div>
+          <h1 class="profile-name">Tanmay Atul Dhoot</h1>
+          <p class="profile-title">AI/ML & Backend Software Engineer</p>
+          <div class="location-badge">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Maharashtra, India</span>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="contact-list">
+          <a href="mailto:tanmayverse776@gmail.com" class="contact-item" id="email-link">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">tanmayverse776@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/tanmaydhoot" target="_blank" rel="noopener noreferrer" class="contact-item" id="linkedin-link">
+            <div class="contact-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/tanmaydhoot</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/mylifeastanmay-hub" target="_blank" rel="noopener noreferrer" class="contact-item" id="github-link">
+            <div class="contact-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">mylifeastanmay-hub</span>
+            </div>
+          </a>
+        </div>
+
+        <hr class="divider">
+
+        <div class="ethical-seal">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <h3>Professional Ethics</h3>
+            <p>Committed to clean code architecture, data privacy, and transparent, explainable AI solutions.</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Main Content Area -->
+      <section class="main-content">
+        <!-- Interactive Navigation Tabs -->
+        <nav class="tabs-nav" aria-label="Resume Section Tabs">
+          <button class="tab-link active" data-tab="overview">Overview</button>
+          <button class="tab-link" data-tab="projects">Projects</button>
+          <button class="tab-link" data-tab="experience">Education & Tracks</button>
+        </nav>
+
+        <!-- Tab Content Containers -->
+        <div class="tab-panels">
+          
+          <!-- Panel 1: Overview -->
+          <div class="tab-panel active" id="overview">
+            <div class="section-card">
+              <h2 class="section-heading"><i class="fa-solid fa-user-tie"></i> Professional Summary</h2>
+              <p class="summary-text">
+                Performance-driven B.Tech student specializing in Artificial Intelligence and Machine Learning. Experienced in building interactive 3D web applications, designing optimized database architectures, and deploying secured fullstack systems. Passionate about translating complex system design into high-performance, secure, and production-scale software solutions.
+              </p>
+            </div>
+
+            <div class="section-card">
+              <h2 class="section-heading"><i class="fa-solid fa-laptop-code"></i> Technical Competencies</h2>
+              <div class="skills-grid">
+                <div class="skill-category">
+                  <h3>Languages</h3>
+                  <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">SQL (MySQL, SQLite)</span>
+                  </div>
+                </div>
+                <div class="skill-category">
+                  <h3>Frameworks & Libraries</h3>
+                  <div class="tags">
+                    <span class="tag">Flask</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Three.js</span>
+                    <span class="tag">SQLAlchemy</span>
+                    <span class="tag">Scikit-learn</span>
+                    <span class="tag">NumPy</span>
+                    <span class="tag">Pandas</span>
+                    <span class="tag">Matplotlib</span>
+                  </div>
+                </div>
+                <div class="skill-category">
+                  <h3>Tools & Cloud</h3>
+                  <div class="tags">
+                    <span class="tag">Git & GitHub</span>
+                    <span class="tag">Vite</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">AWS (Basics)</span>
+                    <span class="tag">Jupyter Notebook</span>
+                  </div>
+                </div>
+                <div class="skill-category">
+                  <h3>Methodologies</h3>
+                  <div class="tags">
+                    <span class="tag">Relational Database Design</span>
+                    <span class="tag">System Normalization (3NF)</span>
+                    <span class="tag">Decoupled Architectures</span>
+                    <span class="tag">API Design & Serialization</span>
+                    <span class="tag">Asynchronous Task Management</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Projects -->
+          <div class="tab-panel" id="projects">
+            <div class="projects-list">
+              
+              <!-- Project 1: Grand Azure Hotel -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-badge">Flask • SQL</div>
+                  <span class="project-date">March 2026</span>
+                </div>
+                <h3 class="project-title">
+                  <a href="https://github.com/mylifeastanmay-hub/grand-azure-hotel" target="_blank" rel="noopener noreferrer">
+                    Grand Azure Hotel — Enterprise Booking System <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </h3>
+                <p class="project-desc">
+                  Engineered a robust, back-end focused enterprise booking and administration system designed to support hospitality operations.
+                </p>
+                <ul class="project-bullets">
+                  <li><strong>Database Optimization:</strong> Authored a highly structured relational schema achieving 3rd Normal Form (3NF) validation, using custom indexing to reduce room allocation query overhead.</li>
+                  <li><strong>Asynchronous Automation:</strong> Integrated background scheduling workers using <code>APScheduler</code> to compute occupancy rates and automate email logs with zero main-thread blockages.</li>
+                  <li><strong>Security Implementation:</strong> Established dynamic session state authentication and secure route guards utilizing <code>Flask-Login</code> to protect customer records.</li>
+                  <li><strong>Asset Pipeline:</strong> Configured an dynamic asset pipeline employing <code>ReportLab</code> to generate machine-readable PDF invoices and <code>Pillow</code> for server-side image compression.</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/mylifeastanmay-hub/grand-azure-hotel" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <i class="fa-brands fa-github"></i> View Repository
+                  </a>
+                </div>
+              </article>
+
+              <!-- Project 2: Tanverse Portfolio -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-badge">TypeScript • Three.js</div>
+                  <span class="project-date">June 2026</span>
+                </div>
+                <h3 class="project-title">
+                  <a href="https://tanverse-portfolio-client.vercel.app" target="_blank" rel="noopener noreferrer">
+                    Tanverse Portfolio — Immersive Fullstack 3D Experience <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </h3>
+                <p class="project-desc">
+                  Designed and deployed a decoupled multi-tier architecture featuring independent administration, server orchestration, and client layouts.
+                </p>
+                <ul class="project-bullets">
+                  <li><strong>3D Graphics Optimization:</strong> Programmed high-performance WebGL graphics loops via <code>Three.js</code> and <code>React Three Fiber</code>, optimizing draw-calls to achieve constant 60 FPS.</li>
+                  <li><strong>Fluid Animations:</strong> Sequence interactive scroll-triggered timelines and smooth bezier transitions using GSAP and Framer Motion spring physics.</li>
+                  <li><strong>Compilation & Styling:</strong> Built a modular UI using Tailwind CSS and fine-tuned Vite compiler tree-shaking, reducing production bundle size by 45%.</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/mylifeastanmay-hub/tanverse-portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <i class="fa-brands fa-github"></i> View Repository
+                  </a>
+                  <a href="https://tanverse-portfolio-client.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link btn-live">
+                    <i class="fa-solid fa-globe"></i> Live Demo
+                  </a>
+                </div>
+              </article>
+
+              <!-- Project 3: FOUNDLY -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-badge">Early-Stage</div>
+                  <span class="project-date">June 2026</span>
+                </div>
+                <h3 class="project-title">
+                  <a href="https://foundly-theta.vercel.app" target="_blank" rel="noopener noreferrer">
+                    FOUNDLY <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </h3>
+                <p class="project-desc">
+                  An early-stage public repository reserved for future system designs, collaborative tools, and feature testing.
+                </p>
+                <ul class="project-bullets">
+                  <li><strong>Project Initialization:</strong> Created a public collaborative hub to coordinate future software engineering workflows.</li>
+                  <li><strong>Target Scope:</strong> Designated for building modular integrations and open-source utility libraries.</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/mylifeastanmay-hub/FOUNDLY" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <i class="fa-brands fa-github"></i> View Repository
+                  </a>
+                  <a href="https://foundly-theta.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link btn-live">
+                    <i class="fa-solid fa-globe"></i> Live Demo
+                  </a>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- Panel 3: Education & Tracks -->
+          <div class="tab-panel" id="experience">
+            <div class="section-card">
+              <h2 class="section-heading"><i class="fa-solid fa-graduation-cap"></i> Education Timeline</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-header">
+                      <h3>Bachelor of Technology (B.Tech)</h3>
+                      <span class="timeline-date">2024 – 2028 (Expected)</span>
+                    </div>
+                    <p class="timeline-org">SVKM's NMIMS (Narsee Monjee Institute of Management Studies)</p>
+                    <p class="timeline-spec">Specialization: Artificial Intelligence & Machine Learning (CGPA: 8.0 / 10.0)</p>
+                    <p class="timeline-location">Shirpur, MH, India</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-card">
+              <h2 class="section-heading"><i class="fa-solid fa-certificate"></i> Certifications & Selections</h2>
+              <ul class="cert-list">
+                <li class="cert-item">
+                  <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                  <div class="cert-info">
+                    <h4>Google AI Professional Certificate</h4>
+                    <p>In Progress — Specialized Technical Track focusing on Deep Learning and Advanced LLMs.</p>
+                  </div>
+                </li>
+                <li class="cert-item">
+                  <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                  <div class="cert-info">
+                    <h4>Amazon ML Summer School</h4>
+                    <p>Academic Selection & Registered Candidate — Selected to participate in intensive machine learning training.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>&copy; 2026 Tanmay Atul Dhoot. Crafted with visual excellence and professional standards.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
